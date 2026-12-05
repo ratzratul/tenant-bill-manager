@@ -936,7 +936,7 @@
   @media print {
 	/* পেছনের পেজের জন্য ডান দিকে বেশি জায়গা রাখা (পাঞ্চ করার জন্য) */
 	.print-back-only {
-	  padding: 1mm 16mm 2mm 2mm !important;
+	  padding: 1mm 17mm 4mm 3mm !important;
 	}
   
 	/* শুধুমাত্র ব্যাক পেজের সেলের স্টাইল */
