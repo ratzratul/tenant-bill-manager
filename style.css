@@ -668,7 +668,7 @@
   
   /* --- Print View (ক্লিন এবং নিচে নিচে লিস্ট) --- */
   @media print {
-	@ {
+	@page {
 	  size: A4;
 	  /* margin: JS থেকে আসবে */
 	}
@@ -707,13 +707,13 @@
 	  /* A4 Width  */
 	  height: 297mm !important;
 	  /* A4 Height  */
-	  padding: 0mm 0mm 0mm 12mm !important;
+	  padding: 4mm 4mm 4mm 17mm !important;
 	  /* বামে পাঞ্চ করার জায়গা  */
 	  box-sizing: border-box;
 	}
   
 	.page-header {
-	  height: 10mm !important;
+	  height: 12mm !important;
 	  display: flex;
 	  align-items: center;
 	  justify-content: center;
@@ -936,7 +936,7 @@
   @media print {
 	/* পেছনের পেজের জন্য ডান দিকে বেশি জায়গা রাখা (পাঞ্চ করার জন্য) */
 	.print-back-only {
-	  padding: 1mm 17mm 6mm 5mm !important;
+	  padding: 1mm 16mm 2mm 2mm !important;
 	}
   
 	/* শুধুমাত্র ব্যাক পেজের সেলের স্টাইল */
