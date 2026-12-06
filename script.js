@@ -589,7 +589,7 @@ function generatePrintView() {
             ${m}
             <p class="total-row"><strong>এই মাসে পাওনাঃ ${enToBnNumber((u+i+d+p).toFixed(0))}৳</strong></p>
             <div style="margin-top:10px; font-size:12px; font-style: italic; border-top: 2px dashed #000; padding-top:4px; text-align: center; line-height: 1.3;">
-            <strong>প্রতি মাসের ৫ তারিখের মধ্যে কারেন্ট বিলের টাকা বিকাশ করতে হবে। বিকাশ নাম্বারঃ 0121092145 রেফারেন্স(Ref): ${l}</strong>
+            <strong>প্রতি মাসের ৫ তারিখের মধ্যে কারেন্ট বিলের টাকা বিকাশ করতে হবে। বিকাশ নাম্বারঃ 01921092145 রেফারেন্স(Ref): ${l}</strong>
             </div>
             </div>`
 		}), r += "</div>", i.innerHTML = r, l.appendChild(i)
