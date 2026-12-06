@@ -707,7 +707,7 @@
 	  /* A4 Width  */
 	  height: 297mm !important;
 	  /* A4 Height  */
-	  padding: 1mm 3mm 4mm 17mm !important;
+	  padding: 0mm 4mm 4mm 17mm !important;
 	  /* বামে পাঞ্চ করার জায়গা  */
 	  box-sizing: border-box;
 	}
@@ -936,16 +936,16 @@
   @media print {
 	/* পেছনের পেজের জন্য ডান দিকে বেশি জায়গা রাখা (পাঞ্চ করার জন্য) */
 	.print-back-only {
-	  padding: 1mm 17mm 4mm 3mm !important;
+	  padding: 0mm 17mm 4mm 4mm !important;
 	}
   
 	/* শুধুমাত্র ব্যাক পেজের সেলের স্টাইল */
 	.print-back-only .bill-cell {
 	  border: none !important;
-	  padding: 10px !important;
+	  padding: 0 12px !important;
 	  display: flex !important;
 	  flex-direction: column;
-	  justify-content: flex-start !important;
+	  justify-content: center !important;
 	  gap: 5px;
 	  overflow: hidden !important;
 	  height: 100%;
@@ -954,12 +954,16 @@
   
 	/* প্রথম টেবিলের (স্ল্যাব রেট) স্টাইল ও ড্যাশ লাইন */
 	.print-back-only .slab-rate-wrapper {
-	  margin-bottom: 2px;
+	  margin: 0 4px 2px 4px;
 	  flex-shrink: 1;
 	  /* জায়গা কম থাকলে অটোমেটিক স্কুইজ করবে */
 	}
   
 	.print-back-only .slab-rate-table {
+	  font-family: "Noto Sans Bengali", sans-serif;
+	  margin: 0 !important;
+	  padding: 0 4px;
+	  flex-shrink: 0;
 	  width: 100%;
 	  font-size: 12px;
 	  /* ১৪ লাইন আঁটানোর জন্য সাইজ অপটিমাইজ করা হলো */
